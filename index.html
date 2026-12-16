@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090b12">
 <title>UV's Game Vault</title>
-
 <style>
 :root{
   color-scheme:dark;
@@ -17,43 +15,32 @@
   --accent:#a78bfa;
   --cyan:#67e8f9;
 }
-
 *{box-sizing:border-box}
-
 body{
   margin:0;
-  background:
-    radial-gradient(ellipse at 15% 0%,#29204c 0,transparent 38%),
-    radial-gradient(ellipse at 90% 12%,#123444 0,transparent 30%),
-    var(--bg);
+  background:radial-gradient(ellipse at 15% 0%,#29204c 0,transparent 38%),radial-gradient(ellipse at 90% 12%,#123444 0,transparent 30%),var(--bg);
   color:var(--text);
   font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   min-height:100vh;
 }
-
 a{color:inherit;text-decoration:none}
-
 .wrap{
   width:min(1160px,calc(100% - 40px));
   margin:auto;
 }
-
 /* HEADER */
-
 header{
   padding:28px 0 18px;
   border-bottom:1px solid #ffffff14;
   background:#090b1288;
   backdrop-filter:blur(12px);
 }
-
 .nav{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:18px;
 }
-
 .brand{
   display:flex;
   align-items:center;
@@ -61,7 +48,6 @@ header{
   font-weight:800;
   letter-spacing:.02em;
 }
-
 .logo{
   width:42px;
   height:42px;
@@ -72,7 +58,6 @@ header{
   font-size:22px;
   box-shadow:0 8px 28px #8b5cf644;
 }
-
 .nav-tag{
   font-size:12px;
   color:#c4b5fd;
@@ -81,11 +66,8 @@ header{
   padding:8px 12px;
   border-radius:99px;
 }
-
 /* HERO */
-
 .hero{padding:68px 0 42px}
-
 .eyebrow{
   color:var(--cyan);
   font-size:12px;
@@ -93,21 +75,18 @@ header{
   letter-spacing:.2em;
   text-transform:uppercase;
 }
-
 h1{
   font-size:clamp(42px,7vw,76px);
   line-height:.98;
   letter-spacing:-.055em;
   margin:15px 0;
 }
-
 h1 span{
   background:linear-gradient(90deg,#c4b5fd,#67e8f9);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
 }
-
 .lead{
   max-width:650px;
   color:#b8c1d2;
@@ -115,13 +94,11 @@ h1 span{
   line-height:1.7;
   margin:18px 0 26px;
 }
-
 .stats{
   display:flex;
   gap:12px;
   flex-wrap:wrap;
 }
-
 .stat{
   border:1px solid #ffffff18;
   background:#ffffff08;
@@ -130,11 +107,8 @@ h1 span{
   color:#cbd5e1;
   font-size:13px;
 }
-
 .stat strong{color:white}
-
 /* GAME LIBRARY */
-
 .toolbar{
   display:flex;
   align-items:center;
@@ -143,18 +117,15 @@ h1 span{
   margin:18px 0 22px;
   flex-wrap:wrap;
 }
-
 .toolbar h2{
   font-size:23px;
   margin:0;
   letter-spacing:-.03em;
 }
-
 .search{
   width:min(320px,100%);
   position:relative;
 }
-
 .search input{
   width:100%;
   padding:13px 15px 13px 42px;
@@ -165,12 +136,10 @@ h1 span{
   outline:none;
   font:inherit;
 }
-
 .search input:focus{
   border-color:#a78bfa;
   box-shadow:0 0 0 3px #a78bfa22;
 }
-
 .search:before{
   content:"⌕";
   position:absolute;
@@ -179,16 +148,13 @@ h1 span{
   font-size:25px;
   color:#9aa5b8;
 }
-
 /* CARDS */
-
 .grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:20px;
   padding-bottom:58px;
 }
-
 .card{
   overflow:hidden;
   border:1px solid #ffffff18;
@@ -196,15 +162,12 @@ h1 span{
   background:linear-gradient(180deg,#171e2d,#101522);
   transition:transform .2s,border-color .2s,box-shadow .2s;
 }
-
 .card:hover{
   transform:translateY(-5px);
   border-color:#a78bfa88;
   box-shadow:0 18px 45px #0006;
 }
-
 /* COVER IMAGES */
-
 .cover{
   height:190px;
   position:relative;
@@ -213,7 +176,6 @@ h1 span{
   justify-content:center;
   overflow:hidden;
 }
-
 .cover-image{
   width:100%;
   height:100%;
@@ -221,20 +183,13 @@ h1 span{
   object-fit:cover;
   object-position:center;
 }
-
-.cover:has(.cover-image):before,
-.cover:has(.cover-image):after{
-  display:none;
-}
-
-.cover:before,
-.cover:after{
+.cover:has(.cover-image):before,.cover:has(.cover-image):after{display:none}
+.cover:before,.cover:after{
   content:"";
   position:absolute;
   border-radius:50%;
   filter:blur(1px);
 }
-
 .cover:before{
   width:210px;
   height:210px;
@@ -242,7 +197,6 @@ h1 span{
   top:-90px;
   background:#ffffff17;
 }
-
 .cover:after{
   width:150px;
   height:150px;
@@ -250,25 +204,14 @@ h1 span{
   bottom:-95px;
   background:#ffffff14;
 }
-
 .cover .symbol{
   font-size:65px;
   filter:drop-shadow(0 10px 18px #0008);
   z-index:1;
 }
-
-.cover.desert{
-  background:linear-gradient(145deg,#4c2d24,#bd7742 48%,#f1c27d);
-}
-
-.cover.mystery{
-  background:linear-gradient(145deg,#15233f,#55418b 55%,#bd8cff);
-}
-
-.cover.adventure{
-  background:linear-gradient(145deg,#073b42,#126c70 52%,#71c9b5);
-}
-
+.cover.desert{background:linear-gradient(145deg,#4c2d24,#bd7742 48%,#f1c27d)}
+.cover.mystery{background:linear-gradient(145deg,#15233f,#55418b 55%,#bd8cff)}
+.cover.adventure{background:linear-gradient(145deg,#073b42,#126c70 52%,#71c9b5)}
 .cover .cover-label{
   position:absolute;
   left:17px;
@@ -279,13 +222,8 @@ h1 span{
   color:#ffffffc9;
   font-weight:800;
 }
-
 /* CARD CONTENT */
-
-.card-body{
-  padding:14px 19px 18px;
-}
-
+.card-body{padding:14px 19px 18px}
 .meta{
   display:flex;
   align-items:center;
@@ -295,44 +233,36 @@ h1 span{
   padding:0;
   line-height:1;
 }
-
 .pill{
   padding:4px 8px;
   font-size:10px;
 }
-
 .card h3{
   font-size:20px;
   margin:4px 0 6px;
   letter-spacing:-.025em;
 }
-
 .card p{
   min-height:48px;
   margin:0 0 11px;
   font-size:13px;
   line-height:1.6;
 }
-
 .game-facts{
   margin:0 0 13px;
   gap:7px;
 }
-
 .fact{
   padding:6px 9px;
   font-size:11px;
 }
-
 /* PLAYTIME */
-
 .game-facts{
   display:flex;
   flex-wrap:wrap;
   gap:7px;
   margin:0 0 13px;
 }
-
 .fact{
   display:inline-flex;
   align-items:center;
@@ -344,14 +274,11 @@ h1 span{
   color:#cbd5e1;
   font-size:11px;
 }
-
 .fact b{
   color:#fff;
   font-weight:700;
 }
-
 /* PLAY BUTTON */
-
 .play{
   display:flex;
   align-items:center;
@@ -366,12 +293,9 @@ h1 span{
   font-size:13px;
   transition:filter .2s;
 }
-
 .play:hover{filter:brightness(1.15)}
 .play span{font-size:16px}
-
 /* EMPTY SEARCH */
-
 .empty{
   display:none;
   color:var(--muted);
@@ -381,9 +305,7 @@ h1 span{
   text-align:center;
   grid-column:1/-1;
 }
-
 /* ARCHIVE NOTE */
-
 .note{
   border:1px solid #fbbf2438;
   background:#fbbf240c;
@@ -394,9 +316,7 @@ h1 span{
   line-height:1.65;
   margin:0 0 34px;
 }
-
 /* FOOTER */
-
 footer{
   border-top:1px solid #ffffff16;
   padding:25px 0 34px;
@@ -404,15 +324,9 @@ footer{
   font-size:12px;
   line-height:1.7;
 }
-
 footer strong{color:#cbd5e1}
-
 /* RESPONSIVE */
-
-@media(max-width:850px){
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){
   .wrap{width:min(100% - 28px,1160px)}
   .hero{padding:48px 0 30px}
@@ -424,164 +338,100 @@ footer strong{color:#cbd5e1}
 }
 </style>
 </head>
-
 <body>
-
 <header>
   <div class="wrap nav">
-    <a class="brand" href="./">
-      <span class="logo">🎮</span>
-      <span>UV'S GAME VAULT</span>
-    </a>
+    <a class="brand" href="./"><span class="logo">🎮</span><span>UV'S GAME VAULT</span></a>
     <span class="nav-tag">✦ PERSONAL ARCADE</span>
   </div>
 </header>
-
 <main class="wrap">
-
   <section class="hero">
     <div class="eyebrow">A collection of playable worlds</div>
-    <h1>ENTER THE <span>GAME VAULT.</span></h1>
-    <p class="lead">
-      Browser adventures, strange worlds, bold experiments, and stories waiting to be played. Pick a game, settle in, and enjoy the ride.
-    </p>
-
+    <h1>ENTER THE <span>UV's GAME VAULT.</span></h1>
+    <p class="lead">Browser adventures, strange worlds, bold experiments, and stories waiting to be played. Pick a game, settle in, and enjoy the ride.</p>
     <div class="stats">
       <div class="stat"><strong id="gameCount">3</strong> games in the vault</div>
       <div class="stat">🌐 Play in your browser</div>
       <div class="stat">⚡ No launcher required</div>
     </div>
   </section>
-
   <section aria-label="Game library">
-
     <div class="toolbar">
       <h2>Choose your adventure <span style="color:#a78bfa">✦</span></h2>
-      <label class="search">
-        <input id="search" type="search" placeholder="Search the vault..." aria-label="Search games">
-      </label>
+      <label class="search"><input id="search" type="search" placeholder="Search the vault..." aria-label="Search games"></label>
     </div>
-
     <div class="grid" id="gameGrid">
-
       <!-- GAME 01 -->
-      <article class="card" data-search="dune desert throne science fiction adventure">
-        <div class="cover desert">
-          <img class="cover-image" src="./images/dune.png" alt="Dune game screenshot">
-          <span class="cover-label">Desert adventure</span>
-        </div>
-
-        <div class="card-body">
-          <div class="meta">
-            <span class="pill">01</span>
-          </div>
-
-          <h3>Dune</h3>
-
-          <p>Enter a vast desert world and explore this browser-based adventure.</p>
-
-          <div class="game-facts">
-            <span class="fact">Estimated playtime: <b>20–25 min</b></span>
-          </div>
-
-          <a class="play" href="./Dune.html">
-            <span>▶</span> PLAY NOW
-          </a>
-        </div>
-      </article>
-
-      <!-- GAME 02 -->
       <article class="card" data-search="dune the desert throne desert science fiction adventure">
         <div class="cover mystery">
           <img class="cover-image" src="./images/desert-throne.png" alt="The Desert Throne game screenshot">
           <span class="cover-label">Story-driven adventure</span>
         </div>
-
         <div class="card-body">
-          <div class="meta">
-            <span class="pill">02</span>
-          </div>
-
+          <div class="meta"><span class="pill">Game 01</span></div>
           <h3>Dune: The Desert Throne</h3>
-
-          <p>A cinematic desert adventure with chapters, characters, and challenges.</p>
-
-          <div class="game-facts">
-            <span class="fact">Estimated playtime: <b>35–40 min</b></span>
-          </div>
-
-          <a class="play" href="./Dune_The_Desert_Throne.html">
-            <span>▶</span> PLAY NOW
-          </a>
+          <p>A cinematic Frank Herbert's desert adventure with chapters, characters, and challenges.</p>
+          <div class="game-facts"><span class="fact">Estimated playtime: <b>35–40 min</b></span></div>
+          <a class="play" href="./Dune_The_Desert_Throne.html"><span>▶</span> PLAY NOW</a>
         </div>
       </article>
-
+      <!-- GAME 02 -->
+      <article class="card" data-search="dune desert throne science fiction adventure">
+        <div class="cover desert">
+          <img class="cover-image" src="./images/dune.png" alt="Dune game screenshot">
+          <span class="cover-label">Simple Adventure</span>
+        </div>
+        <div class="card-body">
+          <div class="meta"><span class="pill">Game 02</span></div>
+          <h3>Dune</h3>
+          <p>Enter the desert world of Arrakis and explore this adventure.</p>
+          <div class="game-facts"><span class="fact">Estimated playtime: <b>20–25 min</b></span></div>
+          <a class="play" href="./Dune.html"><span>▶</span> PLAY NOW</a>
+        </div>
+      </article>
       <!-- GAME 03 -->
       <article class="card" data-search="the last minute thriller suspense adventure">
         <div class="cover adventure">
           <img class="cover-image" src="./images/last-minute.png" alt="The Last Minute game screenshot">
           <span class="cover-label">Time is running</span>
         </div>
-
         <div class="card-body">
-          <div class="meta">
-            <span class="pill">03</span>
-          </div>
-
+          <div class="meta"><span class="pill">Game 03</span></div>
           <h3>The Last Minute</h3>
-
-          <p>Step into a race against time. Every moment counts.</p>
-
-          <div class="game-facts">
-            <span class="fact">Estimated playtime: <b>15–20 min</b></span>
-          </div>
-
-          <a class="play" href="./The%20Last%20Minute.html">
-            <span>▶</span> PLAY NOW
-          </a>
+          <p>Step into a race against time. Every single moment counts before it slips away.</p>
+          <div class="game-facts"><span class="fact">Estimated playtime: <b>15–20 min</b></span></div>
+          <a class="play" href="./The%20Last%20Minute.html"><span>▶</span> PLAY NOW</a>
         </div>
       </article>
-
-      <div class="empty" id="empty">
-        No games match that search. Try another title.
-      </div>
-
+      <div class="empty" id="empty">No games match that search. Try another title.</div>
     </div>
   </section>
-
   <div class="note">
     <strong>Archive note:</strong> This is an independent game collection. Some entries may contain third-party intellectual property. Their inclusion here does not imply ownership, authorization, or endorsement. Publicly hosting a game requires the appropriate distribution rights.
   </div>
-
 </main>
-
 <footer>
   <div class="wrap">
     <strong>UV'S GAME VAULT</strong> · Built for curiosity, creativity, and play.<br>
     © 2026 UV Rohith. Individual games and assets remain the property of their respective rights holders.
   </div>
 </footer>
-
 <script>
 const search=document.getElementById('search');
 const cards=[...document.querySelectorAll('.card')];
 const empty=document.getElementById('empty');
-
 search.addEventListener('input',()=>{
   const q=search.value.trim().toLowerCase();
   let shown=0;
-
   cards.forEach(card=>{
     const match=(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);
     card.style.display=match?'':'none';
     if(match) shown++;
   });
-
   empty.style.display=shown?'none':'block';
 });
-
 document.getElementById('gameCount').textContent=cards.length;
 </script>
-
 </body>
 </html>
