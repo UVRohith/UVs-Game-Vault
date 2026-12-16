@@ -59,18 +59,9 @@ footer strong{color:#cbd5e1}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.wrap{width:min(100% - 28px,1160px)}.hero{padding:48px 0 30px}.grid{grid-template-columns:1fr}.cover{height:175px}.nav-tag{display:none}.lead{font-size:15px}}
 
-.game-facts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
+.game-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 15px}
 .fact{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border:1px solid #ffffff18;border-radius:8px;background:#ffffff08;color:#cbd5e1;font-size:11px}
 .fact b{color:#fff;font-weight:700}
-.gameplay{color:#8994a8;font-size:11px;line-height:1.5;margin:-2px 0 13px}
-.rating-panel{border-top:1px solid #ffffff14;padding-top:12px;margin:0 0 15px}
-.rating-top{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#aeb8ca;font-size:11px}
-.rating-status{color:#c4b5fd}
-.stars{display:flex;gap:4px;margin-top:7px}
-.star-btn{border:0;background:transparent;color:#64748b;font-size:23px;line-height:1;padding:1px 3px;cursor:pointer}
-.star-btn:hover,.star-btn:focus{color:#fbbf24;outline:none}
-.rating-note{color:#718096;font-size:10px;margin-top:5px;line-height:1.45}
-@media(max-width:580px){.fact{font-size:10px}.star-btn{font-size:21px}}
 
 </style>
 </head>
@@ -99,38 +90,24 @@ footer strong{color:#cbd5e1}
       <label class="search"><input id="search" type="search" placeholder="Search the vault..." aria-label="Search games"></label>
     </div>
     <div class="grid" id="gameGrid">
+       <article class="card" data-search="dune the desert throne desert science fiction adventure">
+        <div class="cover mystery"><img class="cover-image" src="./images/desert-throne.png" alt="The Desert Throne game screenshot"><span class="cover-label">Story-driven adventure</span></div>
+        <div class="card-body">
+          <div class="meta"><span>Adventure · Browser</span><span class="pill">Game 01</span></div>
+          <h3>Dune: The Desert Throne</h3>
+          <p>A cinematic desert adventure with chapters, characters, and challenges.</p>
+          <div class="game-facts"><span class="fact">Genre: <b>Story-driven Adventure</b></span><span class="fact">Estimated playtime: <b>35-40 min</b></span></div>
+          <a class="play" href="./Dune_The_Desert_Throne.html"><span>▶</span> PLAY NOW</a>
+        </div>
+      </article>
       <article class="card" data-search="dune desert throne science fiction adventure">
         <div class="cover desert"><img class="cover-image" src="./images/dune.png" alt="Dune game screenshot"><span class="cover-label">Desert adventure</span></div>
         <div class="card-body">
-          <div class="meta"><span>Adventure · Browser</span><span class="pill">Game 01</span></div>
-          <h3>Dune</h3>
-          <p>Enter a vast desert world and explore this browser-based adventure.</p>
-          <div class="game-facts"><span class="fact">Genre: <b>Adventure</b></span><span class="fact">Playtime: <b>To be estimated</b></span><span class="fact">Difficulty: <b>To be rated</b></span></div><div class="gameplay">Gameplay: Exploration · Desert survival</div>
-          <div class="rating-panel" data-rating-id="dune">
-            <div class="rating-top"><span>Rate this game</span><span class="rating-status" id="rating-status-dune">Not rated</span></div>
-            <div class="stars" role="group" aria-label="Rate Dune out of five stars">
-              <button class="star-btn" type="button" data-score="1" aria-label="1 out of 5 stars" title="1 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="2" aria-label="2 out of 5 stars" title="2 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="3" aria-label="3 out of 5 stars" title="3 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="4" aria-label="4 out of 5 stars" title="4 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="5" aria-label="5 out of 5 stars" title="5 out of 5 stars">☆</button>
-            </div>
-            <div class="rating-note">Saved in this browser only; not yet included in a public community rating.</div>
-          </div>
-<a class="play" href="./Dune.html"><span>▶</span> PLAY NOW</a>
-        </div>
-      </article>
-      <article class="card" data-search="dune the desert throne desert science fiction adventure">
-        <div class="cover mystery"><img class="cover-image" src="./images/desert-throne.png" alt="The Desert Throne game screenshot"><span class="cover-label">Story-driven adventure</span></div>
-        <div class="card-body">
           <div class="meta"><span>Adventure · Browser</span><span class="pill">Game 02</span></div>
-          <h3>Dune: The Desert Throne</h3>
-          <p>A cinematic desert adventure with chapters, characters, and challenges.</p>
-          <div class="game-facts"><span class="fact">Genre: <b>Story adventure</b></span><span class="fact">Playtime: <b>To be estimated</b></span><span class="fact">Difficulty: <b>To be rated</b></span></div><div class="gameplay">Gameplay: Chapters · Exploration · Challenges</div>
-          <div class="rating-panel" data-rating-id="desert-throne">
-            <div class="rating-top"><span>Rate this game</span><span class="rating-status" id="rating-status-desert-throne">Not rated</span></div>
-            <div class="stars" role="group" aria-label="Rate Dune: The Desert Throne out of five stars">
-              <button class="star-btn" type="button" data-score="1" aria-label="1 out of 5 stars" title="1 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="2" aria-label="2 out of 5 stars" title="2 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="3" aria-label="3 out of 5 stars" title="3 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="4" aria-label="4 out of 5 stars" title="4 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="5" aria-label="5 out of 5 stars" title="5 out of 5 stars">☆</button>
-            </div>
-            <div class="rating-note">Saved in this browser only; not yet included in a public community rating.</div>
-          </div>
-<a class="play" href="./Dune_The_Desert_Throne.html"><span>▶</span> PLAY NOW</a>
+          <h3>Dune</h3>
+          <p>Enter a desert world and explore this browser-based adventure.</p>
+          <div class="game-facts"><span class="fact">Genre: <b>Pure Adventure</b></span><span class="fact">Estimated playtime: <b>20-25 min</b></span></div>
+          <a class="play" href="./Dune.html"><span>▶</span> PLAY NOW</a>
         </div>
       </article>
       <article class="card" data-search="the last minute thriller suspense adventure">
@@ -139,15 +116,8 @@ footer strong{color:#cbd5e1}
           <div class="meta"><span>Thriller · Browser</span><span class="pill">Game 03</span></div>
           <h3>The Last Minute</h3>
           <p>Step into a race against time. Every moment counts.</p>
-          <div class="game-facts"><span class="fact">Genre: <b>Thriller</b></span><span class="fact">Playtime: <b>To be estimated</b></span><span class="fact">Difficulty: <b>To be rated</b></span></div><div class="gameplay">Gameplay: Time pressure · Suspense</div>
-          <div class="rating-panel" data-rating-id="last-minute">
-            <div class="rating-top"><span>Rate this game</span><span class="rating-status" id="rating-status-last-minute">Not rated</span></div>
-            <div class="stars" role="group" aria-label="Rate The Last Minute out of five stars">
-              <button class="star-btn" type="button" data-score="1" aria-label="1 out of 5 stars" title="1 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="2" aria-label="2 out of 5 stars" title="2 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="3" aria-label="3 out of 5 stars" title="3 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="4" aria-label="4 out of 5 stars" title="4 out of 5 stars">☆</button><button class="star-btn" type="button" data-score="5" aria-label="5 out of 5 stars" title="5 out of 5 stars">☆</button>
-            </div>
-            <div class="rating-note">Saved in this browser only; not yet included in a public community rating.</div>
-          </div>
-<a class="play" href="./The%20Last%20Minute.html"><span>▶</span> PLAY NOW</a>
+          <div class="game-facts"><span class="fact">Genre: <b>Fast-Paced Thriller</b></span><span class="fact">Estimated playtime: <b>15-20 min</b></span></div>
+          <a class="play" href="./The%20Last%20Minute.html"><span>▶</span> PLAY NOW</a>
         </div>
       </article>
       <div class="empty" id="empty">No games match that search. Try another title.</div>
@@ -174,34 +144,6 @@ search.addEventListener('input',()=>{
   empty.style.display=shown?'none':'block';
 });
 document.getElementById('gameCount').textContent=cards.length;
-
-document.querySelectorAll('.rating-panel').forEach(panel=>{
-  const gameId=panel.dataset.ratingId;
-  const status=document.getElementById('rating-status-'+gameId);
-  const buttons=[...panel.querySelectorAll('.star-btn')];
-  const storageKey='uv-game-vault-rating-'+gameId;
-  const saved=localStorage.getItem(storageKey);
-  const paint=score=>{
-    buttons.forEach(btn=>{
-      const value=Number(btn.dataset.score);
-      btn.textContent=value<=score?'★':'☆';
-      btn.style.color=value<=score?'#fbbf24':'#64748b';
-      btn.setAttribute('aria-pressed',value===score?'true':'false');
-    });
-  };
-  if(saved){
-    const score=Number(saved);
-    paint(score);
-    status.textContent='Your rating: '+score+'/5';
-  }
-  buttons.forEach(btn=>btn.addEventListener('click',()=>{
-    const score=Number(btn.dataset.score);
-    localStorage.setItem(storageKey,String(score));
-    paint(score);
-    status.textContent='Your rating: '+score+'/5';
-  }));
-});
-
 </script>
 </body>
 </html>
