@@ -8,83 +8,418 @@
 <title>UV's Game Vault</title>
 
 <style>
-:root{color-scheme:dark;--bg:#090b12;--panel:#121725;--muted:#9aa5b8;--text:#f4f6fb;--accent:#a78bfa;--cyan:#67e8f9}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 15% 0%,#29204c 0,transparent 38%),radial-gradient(ellipse at 90% 12%,#123444 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+:root{
+  color-scheme:dark;
+  --bg:#090b12;
+  --panel:#121725;
+  --muted:#9aa5b8;
+  --text:#f4f6fb;
+  --accent:#a78bfa;
+  --cyan:#67e8f9;
+}
 
-header{padding:28px 0 18px;border-bottom:1px solid #ffffff14;background:#090b1288;backdrop-filter:blur(12px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}
-.logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#8b5cf6,#22d3ee);font-size:22px;box-shadow:0 8px 28px #8b5cf644}
-.nav-tag{font-size:12px;color:#c4b5fd;border:1px solid #a78bfa55;background:#a78bfa14;padding:8px 12px;border-radius:99px}
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at 15% 0%,#29204c 0,transparent 38%),
+    radial-gradient(ellipse at 90% 12%,#123444 0,transparent 30%),
+    var(--bg);
+  color:var(--text);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  min-height:100vh;
+}
+
+a{color:inherit;text-decoration:none}
+
+.wrap{
+  width:min(1160px,calc(100% - 40px));
+  margin:auto;
+}
+
+/* HEADER */
+
+header{
+  padding:28px 0 18px;
+  border-bottom:1px solid #ffffff14;
+  background:#090b1288;
+  backdrop-filter:blur(12px);
+}
+
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+
+.logo{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:linear-gradient(135deg,#8b5cf6,#22d3ee);
+  font-size:22px;
+  box-shadow:0 8px 28px #8b5cf644;
+}
+
+.nav-tag{
+  font-size:12px;
+  color:#c4b5fd;
+  border:1px solid #a78bfa55;
+  background:#a78bfa14;
+  padding:8px 12px;
+  border-radius:99px;
+}
+
+/* HERO */
 
 .hero{padding:68px 0 42px}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.055em;margin:15px 0}
-h1 span{background:linear-gradient(90deg,#c4b5fd,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:650px;color:#b8c1d2;font-size:17px;line-height:1.7;margin:18px 0 26px}
-.stats{display:flex;gap:12px;flex-wrap:wrap}
-.stat{border:1px solid #ffffff18;background:#ffffff08;padding:10px 14px;border-radius:12px;color:#cbd5e1;font-size:13px}
+
+.eyebrow{
+  color:var(--cyan);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+}
+
+h1{
+  font-size:clamp(42px,7vw,76px);
+  line-height:.98;
+  letter-spacing:-.055em;
+  margin:15px 0;
+}
+
+h1 span{
+  background:linear-gradient(90deg,#c4b5fd,#67e8f9);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.lead{
+  max-width:650px;
+  color:#b8c1d2;
+  font-size:17px;
+  line-height:1.7;
+  margin:18px 0 26px;
+}
+
+.stats{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.stat{
+  border:1px solid #ffffff18;
+  background:#ffffff08;
+  padding:10px 14px;
+  border-radius:12px;
+  color:#cbd5e1;
+  font-size:13px;
+}
+
 .stat strong{color:white}
 
-.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px 0 22px;flex-wrap:wrap}
-.toolbar h2{font-size:23px;margin:0;letter-spacing:-.03em}
-.search{width:min(320px,100%);position:relative}
-.search input{width:100%;padding:13px 15px 13px 42px;border-radius:12px;border:1px solid #ffffff20;background:#111725;color:white;outline:none;font:inherit}
-.search input:focus{border-color:#a78bfa;box-shadow:0 0 0 3px #a78bfa22}
-.search:before{content:"⌕";position:absolute;left:15px;top:6px;font-size:25px;color:#9aa5b8}
+/* GAME LIBRARY */
 
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-bottom:58px}
-.card{overflow:hidden;border:1px solid #ffffff18;border-radius:18px;background:linear-gradient(180deg,#171e2d,#101522);transition:transform .2s,border-color .2s,box-shadow .2s}
-.card:hover{transform:translateY(-5px);border-color:#a78bfa88;box-shadow:0 18px 45px #0006}
+.toolbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin:18px 0 22px;
+  flex-wrap:wrap;
+}
 
-.cover{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.cover-image{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
-.cover:has(.cover-image):before,.cover:has(.cover-image):after{display:none}
-.cover:before,.cover:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}
-.cover:before{width:210px;height:210px;right:-35px;top:-90px;background:#ffffff17}
-.cover:after{width:150px;height:150px;left:-45px;bottom:-95px;background:#ffffff14}
-.cover .symbol{font-size:65px;filter:drop-shadow(0 10px 18px #0008);z-index:1}
-.cover.desert{background:linear-gradient(145deg,#4c2d24,#bd7742 48%,#f1c27d)}
-.cover.mystery{background:linear-gradient(145deg,#15233f,#55418b 55%,#bd8cff)}
-.cover.adventure{background:linear-gradient(145deg,#073b42,#126c70 52%,#71c9b5)}
-.cover .cover-label{position:absolute;left:17px;bottom:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#ffffffc9;font-weight:800}
+.toolbar h2{
+  font-size:23px;
+  margin:0;
+  letter-spacing:-.03em;
+}
 
-.card-body{padding:19px}
-.meta{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#aeb8ca;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-.pill{border:1px solid #ffffff20;border-radius:99px;padding:5px 8px;color:#c4b5fd;background:#a78bfa12}
-.card h3{font-size:20px;margin:14px 0 8px;letter-spacing:-.025em}
-.card p{min-height:48px;color:#aeb8ca;font-size:13px;line-height:1.6;margin:0 0 15px}
+.search{
+  width:min(320px,100%);
+  position:relative;
+}
 
-.game-facts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
-.fact{display:inline-flex;align-items:center;gap:5px;padding:7px 10px;border:1px solid #ffffff18;border-radius:8px;background:#ffffff08;color:#cbd5e1;font-size:11px}
-.fact b{color:#fff;font-weight:700}
+.search input{
+  width:100%;
+  padding:13px 15px 13px 42px;
+  border-radius:12px;
+  border:1px solid #ffffff20;
+  background:#111725;
+  color:white;
+  outline:none;
+  font:inherit;
+}
 
-.play{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:12px;border-radius:11px;background:linear-gradient(90deg,#8b5cf6,#6366f1);color:white;font-weight:800;font-size:13px;transition:filter .2s}
+.search input:focus{
+  border-color:#a78bfa;
+  box-shadow:0 0 0 3px #a78bfa22;
+}
+
+.search:before{
+  content:"⌕";
+  position:absolute;
+  left:15px;
+  top:6px;
+  font-size:25px;
+  color:#9aa5b8;
+}
+
+/* CARDS */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+  padding-bottom:58px;
+}
+
+.card{
+  overflow:hidden;
+  border:1px solid #ffffff18;
+  border-radius:18px;
+  background:linear-gradient(180deg,#171e2d,#101522);
+  transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#a78bfa88;
+  box-shadow:0 18px 45px #0006;
+}
+
+/* COVER IMAGES */
+
+.cover{
+  height:190px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.cover-image{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+}
+
+.cover:has(.cover-image):before,
+.cover:has(.cover-image):after{
+  display:none;
+}
+
+.cover:before,
+.cover:after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  filter:blur(1px);
+}
+
+.cover:before{
+  width:210px;
+  height:210px;
+  right:-35px;
+  top:-90px;
+  background:#ffffff17;
+}
+
+.cover:after{
+  width:150px;
+  height:150px;
+  left:-45px;
+  bottom:-95px;
+  background:#ffffff14;
+}
+
+.cover .symbol{
+  font-size:65px;
+  filter:drop-shadow(0 10px 18px #0008);
+  z-index:1;
+}
+
+.cover.desert{
+  background:linear-gradient(145deg,#4c2d24,#bd7742 48%,#f1c27d);
+}
+
+.cover.mystery{
+  background:linear-gradient(145deg,#15233f,#55418b 55%,#bd8cff);
+}
+
+.cover.adventure{
+  background:linear-gradient(145deg,#073b42,#126c70 52%,#71c9b5);
+}
+
+.cover .cover-label{
+  position:absolute;
+  left:17px;
+  bottom:14px;
+  font-size:10px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:#ffffffc9;
+  font-weight:800;
+}
+
+/* CARD CONTENT */
+
+.card-body{padding:17px 19px 19px}
+
+.meta{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:8px;
+  color:#aeb8ca;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+
+.pill{
+  border:1px solid #ffffff20;
+  border-radius:99px;
+  padding:5px 8px;
+  color:#c4b5fd;
+  background:#a78bfa12;
+}
+
+.card h3{
+  font-size:20px;
+  margin:5px 0 6px;
+  letter-spacing:-.025em;
+}
+
+.card p{
+  min-height:48px;
+  color:#aeb8ca;
+  font-size:13px;
+  line-height:1.6;
+  margin:0 0 9px;
+}
+
+/* PLAYTIME */
+
+.game-facts{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin:0 0 13px;
+}
+
+.fact{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:7px 10px;
+  border:1px solid #ffffff18;
+  border-radius:8px;
+  background:#ffffff08;
+  color:#cbd5e1;
+  font-size:11px;
+}
+
+.fact b{
+  color:#fff;
+  font-weight:700;
+}
+
+/* PLAY BUTTON */
+
+.play{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  width:100%;
+  padding:12px;
+  border-radius:11px;
+  background:linear-gradient(90deg,#8b5cf6,#6366f1);
+  color:white;
+  font-weight:800;
+  font-size:13px;
+  transition:filter .2s;
+}
+
 .play:hover{filter:brightness(1.15)}
 .play span{font-size:16px}
 
-.empty{display:none;color:var(--muted);padding:30px;border:1px dashed #ffffff30;border-radius:14px;text-align:center;grid-column:1/-1}
-.note{border:1px solid #fbbf2438;background:#fbbf240c;color:#e8d7ad;border-radius:14px;padding:15px 17px;font-size:12px;line-height:1.65;margin:0 0 34px}
-footer{border-top:1px solid #ffffff16;padding:25px 0 34px;color:#8994a8;font-size:12px;line-height:1.7}
+/* EMPTY SEARCH */
+
+.empty{
+  display:none;
+  color:var(--muted);
+  padding:30px;
+  border:1px dashed #ffffff30;
+  border-radius:14px;
+  text-align:center;
+  grid-column:1/-1;
+}
+
+/* ARCHIVE NOTE */
+
+.note{
+  border:1px solid #fbbf2438;
+  background:#fbbf240c;
+  color:#e8d7ad;
+  border-radius:14px;
+  padding:15px 17px;
+  font-size:12px;
+  line-height:1.65;
+  margin:0 0 34px;
+}
+
+/* FOOTER */
+
+footer{
+  border-top:1px solid #ffffff16;
+  padding:25px 0 34px;
+  color:#8994a8;
+  font-size:12px;
+  line-height:1.7;
+}
+
 footer strong{color:#cbd5e1}
 
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* RESPONSIVE */
+
+@media(max-width:850px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 @media(max-width:580px){
-.wrap{width:min(100% - 28px,1160px)}
-.hero{padding:48px 0 30px}
-.grid{grid-template-columns:1fr}
-.cover{height:175px}
-.nav-tag{display:none}
-.lead{font-size:15px}
-.fact{font-size:10px}
+  .wrap{width:min(100% - 28px,1160px)}
+  .hero{padding:48px 0 30px}
+  .grid{grid-template-columns:1fr}
+  .cover{height:175px}
+  .nav-tag{display:none}
+  .lead{font-size:15px}
+  .fact{font-size:10px}
 }
 </style>
 </head>
 
 <body>
+
 <header>
   <div class="wrap nav">
     <a class="brand" href="./">
@@ -96,10 +431,14 @@ footer strong{color:#cbd5e1}
 </header>
 
 <main class="wrap">
+
   <section class="hero">
     <div class="eyebrow">A collection of playable worlds</div>
     <h1>ENTER THE <span>GAME VAULT.</span></h1>
-    <p class="lead">Browser adventures, strange worlds, bold experiments, and stories waiting to be played. Pick a game, settle in, and enjoy the ride.</p>
+    <p class="lead">
+      Browser adventures, strange worlds, bold experiments, and stories waiting to be played. Pick a game, settle in, and enjoy the ride.
+    </p>
+
     <div class="stats">
       <div class="stat"><strong id="gameCount">3</strong> games in the vault</div>
       <div class="stat">🌐 Play in your browser</div>
@@ -108,6 +447,7 @@ footer strong{color:#cbd5e1}
   </section>
 
   <section aria-label="Game library">
+
     <div class="toolbar">
       <h2>Choose your adventure <span style="color:#a78bfa">✦</span></h2>
       <label class="search">
@@ -123,17 +463,23 @@ footer strong{color:#cbd5e1}
           <img class="cover-image" src="./images/dune.png" alt="Dune game screenshot">
           <span class="cover-label">Desert adventure</span>
         </div>
+
         <div class="card-body">
           <div class="meta">
-            <span>Game</span>
             <span class="pill">01</span>
           </div>
+
           <h3>Dune</h3>
+
           <p>Enter a vast desert world and explore this browser-based adventure.</p>
+
           <div class="game-facts">
             <span class="fact">Estimated playtime: <b>20–25 min</b></span>
           </div>
-          <a class="play" href="./Dune.html"><span>▶</span> PLAY NOW</a>
+
+          <a class="play" href="./Dune.html">
+            <span>▶</span> PLAY NOW
+          </a>
         </div>
       </article>
 
@@ -143,17 +489,23 @@ footer strong{color:#cbd5e1}
           <img class="cover-image" src="./images/desert-throne.png" alt="The Desert Throne game screenshot">
           <span class="cover-label">Story-driven adventure</span>
         </div>
+
         <div class="card-body">
           <div class="meta">
-            <span>Game</span>
             <span class="pill">02</span>
           </div>
+
           <h3>Dune: The Desert Throne</h3>
+
           <p>A cinematic desert adventure with chapters, characters, and challenges.</p>
+
           <div class="game-facts">
             <span class="fact">Estimated playtime: <b>35–40 min</b></span>
           </div>
-          <a class="play" href="./Dune_The_Desert_Throne.html"><span>▶</span> PLAY NOW</a>
+
+          <a class="play" href="./Dune_The_Desert_Throne.html">
+            <span>▶</span> PLAY NOW
+          </a>
         </div>
       </article>
 
@@ -163,27 +515,37 @@ footer strong{color:#cbd5e1}
           <img class="cover-image" src="./images/last-minute.png" alt="The Last Minute game screenshot">
           <span class="cover-label">Time is running</span>
         </div>
+
         <div class="card-body">
           <div class="meta">
-            <span>Game</span>
             <span class="pill">03</span>
           </div>
+
           <h3>The Last Minute</h3>
+
           <p>Step into a race against time. Every moment counts.</p>
+
           <div class="game-facts">
             <span class="fact">Estimated playtime: <b>15–20 min</b></span>
           </div>
-          <a class="play" href="./The%20Last%20Minute.html"><span>▶</span> PLAY NOW</a>
+
+          <a class="play" href="./The%20Last%20Minute.html">
+            <span>▶</span> PLAY NOW
+          </a>
         </div>
       </article>
 
-      <div class="empty" id="empty">No games match that search. Try another title.</div>
+      <div class="empty" id="empty">
+        No games match that search. Try another title.
+      </div>
+
     </div>
   </section>
 
   <div class="note">
     <strong>Archive note:</strong> This is an independent game collection. Some entries may contain third-party intellectual property. Their inclusion here does not imply ownership, authorization, or endorsement. Publicly hosting a game requires the appropriate distribution rights.
   </div>
+
 </main>
 
 <footer>
@@ -213,5 +575,6 @@ search.addEventListener('input',()=>{
 
 document.getElementById('gameCount').textContent=cards.length;
 </script>
+
 </body>
 </html>
