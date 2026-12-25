@@ -279,12 +279,6 @@ h1 span{
   font-weight:700;
 }
 /* PLAY BUTTON */
-.play-options{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:9px;
-}
-
 .play-pc{
   background:linear-gradient(90deg,#8b5cf6,#6366f1);
 }
@@ -293,10 +287,10 @@ h1 span{
   background:linear-gradient(90deg,#0891b2,#0e7490);
 }
 
-@media(max-width:380px){
-  .play-options{
-    grid-template-columns:1fr;
-  }
+.play-options{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:9px;
 }
   
 .play{
@@ -395,7 +389,7 @@ footer strong{color:#cbd5e1}
           <div class="game-facts">
             <span class="fact">Estimated playtime: <b>90–120 min</b></span>
           </div>
-
+          
           <div class="play-options">
             <a class="play play-pc" href="./Varanasi.html">
               <span>🖥</span> PLAY NOW · PC
@@ -416,8 +410,18 @@ footer strong{color:#cbd5e1}
           <div class="meta"><span class="pill">GAME 02</span></div>
           <h3>Dune: The Desert Throne</h3>
           <p>Inspired by Frank Herbert's classic world — a cinematic scorching desert adventure with deadly challenges.</p>
-          <div class="game-facts"><span class="fact">Estimated playtime: <b>35–40 min</b></span></div>
-          <a class="play" href="./Dune_The_Desert_Throne.html"><span>▶</span> PLAY NOW</a>
+          <div class="game-facts">
+            <span class="fact">Estimated playtime: <b>35–40 min</b></span>
+          </div>
+      
+          <div class="play-options">
+            <a class="play play-pc" href="./Dune_The_Desert_Throne.html">
+              <span>🖥</span> PLAY NOW · PC
+            </a>
+            <a class="play play-mobile" href="./Dune_The_Desert_Throne_mobile.html">
+              <span>📱</span> PLAY NOW · MOBILE
+            </a>
+          </div>
         </div>
       </article>
       <!-- GAME 03 -->
