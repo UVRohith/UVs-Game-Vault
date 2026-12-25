@@ -287,10 +287,23 @@ h1 span{
   background:linear-gradient(90deg,#0891b2,#0e7490);
 }
 
-.play-options{
-  display:grid;
-  grid-template-columns:1fr;
-  gap:9px;
+.play-section {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.play-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #fff;
+}
+
+.play-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
 }
   
 .play{
@@ -390,16 +403,15 @@ footer strong{color:#cbd5e1}
             <span class="fact">Estimated playtime: <b>90–120 min</b></span>
           </div>
           
-          <div class="play-options">
-            <a class="play play-pc" href="./Varanasi.html">
-              <span>🖥</span> PLAY NOW · PC
-            </a>
-            <a class="play play-mobile" href="./Varanasi-mobile.html">
-              <span>📱</span> PLAY NOW · MOBILE
-            </a>
-          </div>
+      <div class="play-section">
+        <div class="play-label">PLAY NOW:</div>
+        <div class="play-options">
+          <a href="./Varanasi.html" class="play play-pc">🖥 PC</a>
+          <a href="./Varanasi-mobile.html" class="play play-mobile">📱 Mobile</a>
         </div>
+      </div>
       </article>
+      
       <!-- GAME 02 -->
       <article class="card" data-search="dune the desert throne desert science fiction adventure">
         <div class="cover mystery">
@@ -413,17 +425,15 @@ footer strong{color:#cbd5e1}
           <div class="game-facts">
             <span class="fact">Estimated playtime: <b>35–40 min</b></span>
           </div>
-      
+          
+        <div class="play-section">
+          <div class="play-label">PLAY NOW:</div>
           <div class="play-options">
-            <a class="play play-pc" href="./Dune_The_Desert_Throne.html">
-              <span>🖥</span> PLAY NOW · PC
-            </a>
-            <a class="play play-mobile" href="./Dune_The_Desert_Throne_mobile.html">
-              <span>📱</span> PLAY NOW · MOBILE
-            </a>
+            <a href="./Dune_The_Desert_Throne.html" class="play play-pc">🖥 PC</a>
+            <a href="./Dune_The_Desert_Throne_mobile.html" class="play play-mobile">📱 Mobile</a>
           </div>
-        </div>
       </article>
+          
       <!-- GAME 03 -->
       <article class="card" data-search="dune desert throne science fiction adventure">
         <div class="cover desert">
